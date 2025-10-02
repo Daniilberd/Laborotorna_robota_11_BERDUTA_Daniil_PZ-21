@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Декоративні ефекти</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      /* Градієнт для фону */
+      background: linear-gradient(to right, #ff7e5f, #feb47b);
+      padding: 20px;
+    }
+
+    /* Заголовок з тінню та псевдоелементом */
+    .fancy-heading {
+      font-size: 36px;
+      text-align: center;
+      color: #fff;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.5); /* Тінь для тексту */
+      position: relative;
+      margin-bottom: 30px;
+    }
+
+    .fancy-heading::before {
+      content: "★";
+      color: gold;
+      margin-right: 10px;
+    }
+
+    .fancy-heading::after {
+      content: "★";
+      color: gold;
+      margin-left: 10px;
+    }
+
+    /* Блок із тінню та заокругленням */
+    .box {
+      background: #fff;
+      padding: 20px;
+      border-radius: 15px; /* Заокруглені кути */
+      box-shadow: 4px 4px 15px rgba(0,0,0,0.3); /* Тінь для блоку */
+      max-width: 400px;
+      margin: 20px auto;
+      text-align: center;
+      font-size: 18px;
+    }
+
+    /* Кнопка з ефектами */
+    .button {
+      display: block;
+      margin: 30px auto;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 25px;
+      background: linear-gradient(to right, #6a11cb, #2575fc);
+      color: #fff;
+      font-size: 18px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+    }
+
+    .button:hover {
+      background: linear-gradient(to right, #2575fc, #6a11cb);
+      transform: scale(1.05);
+      box-shadow: 4px 4px 15px rgba(0,0,0,0.4);
+    }
+
+  </style>
+</head>
+<body>
+  <h1 class="fancy-heading">Заголовок з декоративними ефектами</h1>
+
+  <div class="box">
+    Це блок з тінню та заокругленими кутами.
+  </div>
+
+  <button class="button">Наведіть на мене!</button>
+</body>
+</html>
